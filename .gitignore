@@ -1,0 +1,40 @@
+# MIMIC data and anything derived from it: never commit
+data/
+*checkpoints*/
+embeddings/
+*.duckdb
+*.parquet
+*.csv
+*.csv.gz
+*.gz
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.cbm
+*.zip
+!results/**/*.csv
+
+# manuscript drafts stay out of the public repository
+paper/
+
+# local, OS, and editor files (WSL & VS Code)
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+*.IDENTIFIER
+*Zone.Identifier
